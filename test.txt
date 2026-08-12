@@ -1,0 +1,15 @@
+Rest Api--JSON
+
+GET/users -List all users
+
+GET/api/users/1-HTML document Render
+GET/api/users/2 -GET the user with ID 2 
+
+Dynamic path parameter
+GET/api/users/:id
+
+POST/api/users -Create new users
+
+PATCH/api/users/1 -Edit the user with ID 1
+
+DELETE/api/users/1 - Delete the user with ID 1
