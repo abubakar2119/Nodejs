@@ -28,3 +28,53 @@
 1786542474381: GET: /api/users
 
 1786542741028: GET: /api/users
+
+1786545495532: POST: /api/users
+
+1786545580740: POST: /api/users
+
+1786546098094: POST: /api/users
+
+1786546112015: GET: /api/users
+
+1786546123753: GET: /api/users
+
+1786546131595: PATCH: /api/users
+
+1786547336110: POST: /api/users
+
+1786547569140: POST: /api/users
+
+1786547571047: POST: /api/users
+
+1786547582721: POST: /api/users
+
+1786547792866: POST: /api/users
+
+1786547835651: POST: /api/users
+
+1786547847380: POST: /api/users
+
+1786547949334: POST: /api/users
+
+1786548054720: POST: /api/userss
+
+1786548243731: POST: /api/userss/20000000
+
+1786548268650: POST: /api/users/2000
+
+1786548315092: POST: /api/users/2000
+
+1786548322177: POST: /api/users/100
+
+1786548323440: POST: /api/users/100
+
+1786548346150: GET: /api/users/200000
+
+1786548366033: POST: /api/users
+
+1786548381498: GET: /api/users/3
+
+1786548672924: GET: /api/users/3
+
+1786548715944: GET: /api/users/3
